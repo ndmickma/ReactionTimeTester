@@ -1,4 +1,4 @@
-## Worksheet
+## ReactionTimeTester
 
 ## What is it? 
 
@@ -8,11 +8,9 @@
 
 
 ## How to run it: 
-Download the ReactionTimeTester.java from the releases page Go to terminal and run game using command: 
+Download the ReactionTimeTester.jar from the releases page Go to terminal and run game using command: 
 
-javac ReactionTimeTester.java 
-
-java ReactionTimeTester
+java -jar ReactionTimeTester.jar
 
 
 ## Key Features: 
